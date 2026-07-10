@@ -1,0 +1,6 @@
+# Treat the binary coursework artifacts as binary — no line-ending
+# normalization, no attempt to diff or merge them as text.
+*.mpp   binary
+*.pptx  binary
+*.pdf   binary
+*.png   binary

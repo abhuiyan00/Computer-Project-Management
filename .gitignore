@@ -1,0 +1,10 @@
+# OS clutter
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Office / MS Project temporary and backup files
+~$*
+*.tmp
+*.bak
