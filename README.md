@@ -1,5 +1,8 @@
 # Computer Project Management
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Open source](https://img.shields.io/badge/open%20source-free%20to%20use-brightgreen.svg)](#license)
+
 Coursework for the **Computer Project Management** course (Wrocław University of Science
 and Technology / Politechnika Wrocławska, 2026). Across the labs, **one** project schedule
 is built up stage by stage in **Microsoft Project** — from an empty work breakdown to a
@@ -165,3 +168,11 @@ Process, Politics, Performance), and the AI-driven future of the discipline.
 
 Computer Project Management · Wrocław University of Science and Technology, 2026.
 Author: **Alimuzzaman Farhan Bhuiyan** (254736).
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE) — open source and free to use. You may use, copy,
+modify, and redistribute everything in this repository for any purpose, including commercially;
+the only condition is to keep the copyright and license notice.
