@@ -1,8 +1,5 @@
 # Computer Project Management
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Open source](https://img.shields.io/badge/open%20source-free%20to%20use-brightgreen.svg)](#license)
-
 Coursework for the **Computer Project Management** course (Wrocław University of Science
 and Technology / Politechnika Wrocławska, 2026). Across the labs, **one** project schedule
 is built up stage by stage in **Microsoft Project** — from an empty work breakdown to a
@@ -171,8 +168,19 @@ Author: **Alimuzzaman Farhan Bhuiyan** (254736).
 
 ---
 
+## Technology
+
+- **Microsoft Project** — carries the Export/Import Management System schedule from the Lab 1 work-breakdown exercise through the Lab 7–8 summary stage in the `.mpp` files.
+- **PDF** — preserves the baseline-and-tracking and final-summary reports for review without opening a project-planning application.
+- **PowerPoint** — packages the seminar on IT project-management environments as a portable presentation deck.
+
+## Skills demonstrated
+
+- Structuring a software initiative as a work breakdown structure.
+- Modelling task dependencies and resource assignments in a project schedule.
+- Establishing a baseline and interpreting subsequent schedule and cost tracking.
+- Communicating planning decisions through written reports and a seminar presentation.
+
 ## License
 
-Released under the [MIT License](LICENSE) — open source and free to use. You may use, copy,
-modify, and redistribute everything in this repository for any purpose, including commercially;
-the only condition is to keep the copyright and license notice.
+MIT ([`LICENSE`](LICENSE)).
